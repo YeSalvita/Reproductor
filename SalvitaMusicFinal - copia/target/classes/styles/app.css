@@ -1,0 +1,199 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #0d0d10;
+}
+
+.sidebar {
+    -fx-background-color: #09090b;
+    -fx-padding: 24;
+    -fx-spacing: 16;
+    -fx-border-color: transparent #241115 transparent transparent;
+}
+
+.brand {
+    -fx-text-fill: #ff3347;
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+}
+
+.profile-badge {
+    -fx-background-color: #ff3347;
+    -fx-background-radius: 18;
+    -fx-min-width: 36;
+    -fx-min-height: 36;
+    -fx-alignment: center;
+    -fx-text-fill: white;
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255, 51, 71, 0.45), 18, 0.35, 0, 4);
+}
+
+.title,
+.section-title {
+    -fx-text-fill: white;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-text-fill: #f4f4f5;
+    -fx-font-size: 18;
+}
+
+.track-title {
+    -fx-text-fill: white;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.now-playing-title {
+    -fx-text-fill: white;
+    -fx-font-size: 25;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+}
+
+.muted {
+    -fx-text-fill: #b8b8c2;
+}
+
+.content {
+    -fx-background-color: linear-gradient(to bottom right, #181014, #0e0e12 58%, #150b0e);
+    -fx-padding: 24;
+    -fx-spacing: 16;
+}
+
+.search-bar,
+.surface,
+.detail-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.055);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 8;
+}
+
+.search-bar {
+    -fx-padding: 12;
+}
+
+.surface,
+.detail-panel {
+    -fx-padding: 16;
+}
+
+.artwork-frame {
+    -fx-background-color: #100f13;
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255, 51, 71, 0.35);
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.55), 26, 0.25, 0, 10);
+}
+
+.search-field {
+    -fx-background-color: #1d1d24;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #90909a;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #30303a;
+    -fx-padding: 11 15;
+}
+
+.search-field:focused {
+    -fx-border-color: #ff3347;
+}
+
+.primary-button {
+    -fx-background-color: #ff3347;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 18;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover,
+.play-button:hover {
+    -fx-background-color: #ff5264;
+}
+
+.control-button {
+    -fx-background-color: #24242c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 9 14;
+    -fx-min-width: 84;
+    -fx-cursor: hand;
+}
+
+.control-button:hover {
+    -fx-background-color: #31313a;
+}
+
+.play-button {
+    -fx-background-color: #ff3347;
+    -fx-text-fill: white;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-background-radius: 22;
+    -fx-min-width: 104;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 51, 71, 0.38), 20, 0.35, 0, 5);
+}
+
+.list-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 3;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-padding: 9;
+    -fx-background-radius: 8;
+}
+
+.list-cell:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+}
+
+.list-cell:selected {
+    -fx-background-color: rgba(255, 51, 71, 0.88);
+}
+
+.list-cell:selected .muted {
+    -fx-text-fill: #ffe5e8;
+}
+
+.status-pill {
+    -fx-background-color: rgba(255, 51, 71, 0.14);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255, 51, 71, 0.35);
+    -fx-border-radius: 8;
+    -fx-padding: 8 12;
+}
+
+.player-bar {
+    -fx-background-color: #111116;
+    -fx-padding: 15 20;
+    -fx-border-color: #2a1418 transparent transparent transparent;
+}
+
+.slider .track {
+    -fx-background-color: #303039;
+    -fx-background-radius: 4;
+    -fx-pref-height: 5;
+}
+
+.slider .thumb {
+    -fx-background-color: #ff3347;
+    -fx-effect: dropshadow(gaussian, rgba(255, 51, 71, 0.45), 10, 0.35, 0, 2);
+}
+
+.progress-indicator {
+    -fx-progress-color: #ff3347;
+}
